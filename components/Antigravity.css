@@ -1,0 +1,33 @@
+.antigravity {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.antigravity__canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Keep the effect behind portfolio content while letting pointer input reach it. */
+.antigravity-page {
+  isolation: isolate;
+  background: transparent;
+}
+
+.antigravity-page > main {
+  position: relative;
+  z-index: 1;
+}
+
+.antigravity-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}

@@ -1,0 +1,28 @@
+{
+  "name": "abenu-engineering-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "capture": "node scripts/capture-site.mjs",
+    "compare": "node scripts/compare-viewports.mjs",
+    "diff": "node scripts/diff-viewports.mjs",
+    "verify": "node scripts/verify-har.mjs",
+    "interactions": "node scripts/interaction-smoke.mjs",
+    "manifest": "node scripts/build-manifests.mjs",
+    "check-assets": "node scripts/check-assets.mjs",
+    "animations": "node scripts/compare-animations.mjs",
+    "build:antigravity": "esbuild components/antigravity-page.jsx --bundle --minify --format=iife --jsx=automatic --target=es2020 --outfile=js/antigravity.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.65.1",
+    "pngjs": "^7.0.0"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
